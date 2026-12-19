@@ -2,6 +2,8 @@
 
 I study **Computer Science at NIT Patna**. I build full-stack web apps, explore computer vision and write short fiction. The knot above is a nod to the one you can spin in my [portfolio](https://github.com/AAbhishek21062001/portfolio).
 
+**[Connect with me on LinkedIn ↗](https://www.linkedin.com/in/abhishek-anand-b4b81b241)**
+
 ## Projects
 
 <table>

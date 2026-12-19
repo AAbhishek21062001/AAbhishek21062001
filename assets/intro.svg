@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="name description">
   <title id="name">Abhishek Anand</title>
-  <desc id="description">Software developer and writer. A luminous trefoil turns beside the name, inspired by the interactive sculpture in Abhishek’s portfolio.</desc>
+  <desc id="description">Software developer and writer. A luminous trefoil turns beside the name, inspired by the interactive sculpture in Abhishek’s portfolio. A small robot cat floats and blinks beside the name.</desc>
   <defs>
     <clipPath id="frame"><rect width="1000" height="350" rx="24"/></clipPath>
     <linearGradient id="night" x2="1" y2="1">
@@ -30,12 +30,25 @@
     <path id="star" d="M0-11 Q1-1 11 0 Q1 1 0 11 Q-1 1-11 0 Q-1-1 0-11Z"/>
     <path id="loop" pathLength="600" d="M-113.02 65.25 C-116.81 58.67 -118.87 51.1 -119 43.07 C-119.13 35.04 -117.34 26.56 -113.64 18.22 C-109.94 9.87 -104.35 1.67 -97.09 -5.83 C-89.84 -13.33 -80.93 -20.13 -70.8 -25.77 C-60.67 -31.41 -49.31 -35.89 -37.31 -38.91 C-25.3 -41.94 -12.65 -43.5 0 -43.5 C12.65 -43.5 25.3 -41.94 37.31 -38.91 C49.31 -35.89 60.67 -31.41 70.8 -25.77 C80.93 -20.13 89.84 -13.33 97.09 -5.83 C104.35 1.67 109.94 9.87 113.64 18.22 C117.34 26.56 119.13 35.04 119 43.07 C118.87 51.1 116.81 58.67 113.02 65.25 C109.22 71.83 103.69 77.39 96.8 81.52 C89.91 85.65 81.67 88.34 72.59 89.31 C63.52 90.28 53.62 89.53 43.5 87 C33.38 84.47 23.04 80.15 13.08 74.2 C3.13 68.25 -6.43 60.65 -15.05 51.77 C-23.67 42.88 -31.35 32.71 -37.67 21.75 C-44 10.79 -48.97 -0.95 -52.36 -12.85 C-55.74 -24.76 -57.54 -36.83 -57.72 -48.43 C-57.9 -60.03 -56.46 -71.14 -53.59 -81.17 C-50.72 -91.2 -46.42 -100.15 -41.04 -107.52 C-35.67 -114.89 -29.22 -120.69 -22.2 -124.59 C-15.18 -128.49 -7.59 -130.5 0 -130.5 C7.59 -130.5 15.18 -128.49 22.2 -124.59 C29.22 -120.69 35.67 -114.89 41.04 -107.52 C46.42 -100.15 50.72 -91.2 53.59 -81.17 C56.46 -71.14 57.9 -60.03 57.72 -48.43 C57.54 -36.83 55.74 -24.76 52.36 -12.85 C48.97 -0.95 44 10.79 37.67 21.75 C31.35 32.71 23.67 42.88 15.05 51.77 C6.43 60.65 -3.13 68.25 -13.08 74.2 C-23.04 80.15 -33.38 84.47 -43.5 87 C-53.62 89.53 -63.52 90.28 -72.59 89.31 C-81.67 88.34 -89.91 85.65 -96.8 81.52 C-103.69 77.39 -109.22 71.83 -113.02 65.25Z"/>
     <path id="over" pathLength="300" d="M-113.02 65.25 C-116.81 58.67 -118.87 51.1 -119 43.07 C-119.13 35.04 -117.34 26.56 -113.64 18.22 C-109.94 9.87 -104.35 1.67 -97.09 -5.83 C-89.84 -13.33 -80.93 -20.13 -70.8 -25.77 C-60.67 -31.41 -49.31 -35.89 -37.31 -38.91 C-25.3 -41.94 -12.65 -43.5 0 -43.5 M113.02 65.25 C109.22 71.83 103.69 77.39 96.8 81.52 C89.91 85.65 81.67 88.34 72.59 89.31 C63.52 90.28 53.62 89.53 43.5 87 C33.38 84.47 23.04 80.15 13.08 74.2 C3.13 68.25 -6.43 60.65 -15.05 51.77 C-23.67 42.88 -31.35 32.71 -37.67 21.75 M0 -130.5 C7.59 -130.5 15.18 -128.49 22.2 -124.59 C29.22 -120.69 35.67 -114.89 41.04 -107.52 C46.42 -100.15 50.72 -91.2 53.59 -81.17 C56.46 -71.14 57.9 -60.03 57.72 -48.43 C57.54 -36.83 55.74 -24.76 52.36 -12.85 C48.97 -0.95 44 10.79 37.67 21.75"/>
+    <linearGradient id="shell" x1=".3" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".52" stop-color="#d0ebff"/>
+      <stop offset="1" stop-color="#919bf8"/>
+    </linearGradient>
     <style>
+      @keyframes hoverPet { 50% { transform: translateY(-7px) } }
+      @keyframes blinkPet { 0%, 42%, 48%, 100% { transform: scaleY(1) } 45% { transform: scaleY(.11) } }
+      @keyframes wagPet { 50% { transform: rotate(20deg) } }
+      @keyframes shadowPet { 50% { opacity: .13; transform: scaleX(.78) } }
       @keyframes spin { to { transform: rotate(360deg) } }
       @keyframes travel { to { stroke-dashoffset: -100 } }
       @keyframes breathe { 50% { opacity: .35 } }
       @keyframes arrive { from { opacity: .15; transform: translateX(-14px) } }
       @media (prefers-reduced-motion: no-preference) {
+        .pet-float { animation: hoverPet 3.2s ease-in-out infinite }
+        .pet-eyes { transform-origin: 0 0; animation: blinkPet 4.8s ease-in-out infinite }
+        .pet-tail { transform-origin: 0 0; animation: wagPet 2.4s ease-in-out infinite }
+        .pet-shadow { transform-origin: 0 0; animation: shadowPet 3.2s ease-in-out infinite }
         .sculpture { transform-origin: 0 0; animation: spin 72s linear infinite }
         .glint { animation: travel 6s linear infinite }
         .drift { animation: travel 20s linear infinite reverse }
@@ -94,7 +107,7 @@
     <use xlink:href="#star" transform="translate(550 85)"/>
     <use xlink:href="#star" transform="translate(902 270) scale(.72)"/>
     <use xlink:href="#star" transform="translate(922 64) scale(.55)"/>
-    <use xlink:href="#star" transform="translate(523 240) scale(.48)"/>
+    <use xlink:href="#star" transform="translate(461 230) scale(.48)"/>
   </g>
   <g font-family="Inter, Helvetica, Arial, sans-serif">
     <g class="intro" font-weight="bold" font-size="100" letter-spacing="-4.5">
@@ -103,5 +116,37 @@
     </g>
     <path d="M66 267l9 9-9 9m15 0h11" fill="none" stroke="#64f0eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="110" y="285" font-size="26" fill="#d9e4ff" letter-spacing=".45">Software developer <tspan fill="#84dafa">&amp;</tspan> writer</text>
+  </g>
+  <!-- A hovering robot kitten in the gap beside Anand. -->
+  <g transform="translate(513 192)">
+    <ellipse class="pet-shadow" cy="58" rx="27" ry="3" fill="#7399ff" opacity=".28"/>
+    <g class="pet-float">
+      <g transform="translate(17 32)">
+        <g class="pet-tail">
+          <path d="M0 0 C31 6 17-16 30-18" fill="none" stroke="#818ef5" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="30" cy="-18" r="4" fill="#76ffef"/>
+        </g>
+      </g>
+      <path d="M-20 11 Q-27 42 0 42 Q27 42 20 11Z" fill="url(#shell)" stroke="#788adc" stroke-width="1.5"/>
+      <path d="M0 34l-6-6a3.6 3.6 0 0 1 6-4 3.6 3.6 0 0 1 6 4Z" fill="#7447d6"/>
+      <g fill="url(#shell)" stroke="#889ced" stroke-width="1.4">
+        <rect x="-31" y="17" width="13" height="20" rx="6.5" transform="rotate(19 -24 24)"/>
+        <rect x="18" y="17" width="13" height="20" rx="6.5" transform="rotate(-19 24 24)"/>
+      </g>
+      <g transform="rotate(-6)">
+        <path d="M-31-13 L-30-36 Q-29-41-25-38 L-8-26 H8 L25-38 Q29-41 30-36 L31-13" fill="url(#shell)" stroke="#bdcfff" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M-26-32l12 9-12 4z M26-32l-12 9 12 4z" fill="#9977f6"/>
+        <rect x="-36" y="-25" width="72" height="43" rx="18" fill="url(#shell)" stroke="#e2ecff" stroke-width="1.4"/>
+        <rect x="-30" y="-19" width="60" height="32" rx="14" fill="#0a1435" stroke="#7789cc" stroke-width="1.5"/>
+        <g transform="translate(-2 -4)">
+          <g class="pet-eyes" fill="#72fff5">
+            <rect x="-17" y="-6" width="7" height="12" rx="3.5"/>
+            <rect x="10" y="-6" width="7" height="12" rx="3.5"/>
+          </g>
+          <path d="M-5 4q2 5 5 1 3 4 5-1" fill="none" stroke="#8cffff" stroke-width="1.9" stroke-linecap="round"/>
+        </g>
+        <path d="M-24 4h4m36 0h4" stroke="#ff9ed7" stroke-width="2.8" stroke-linecap="round"/>
+      </g>
+    </g>
   </g>
 </svg>

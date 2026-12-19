@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="name description">
+  <title id="name">Abhishek Anand</title>
+  <desc id="description">Software developer and writer. A luminous trefoil turns beside the name, inspired by the interactive sculpture in Abhishek’s portfolio.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="350" rx="24"/></clipPath>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#070e20"/>
+      <stop offset=".56" stop-color="#0b1230"/>
+      <stop offset="1" stop-color="#100d28"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#315aff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#6142f2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="-120" y1="-110" x2="115" y2="110">
+      <stop stop-color="#88fff4"/>
+      <stop offset=".23" stop-color="#27daff"/>
+      <stop offset=".48" stop-color="#6b92ff"/>
+      <stop offset=".76" stop-color="#b190ff"/>
+      <stop offset="1" stop-color="#ffa4ed"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="1" y2="0">
+      <stop stop-color="#79fbf6"/>
+      <stop offset=".52" stop-color="#79baff"/>
+      <stop offset="1" stop-color="#b9a2ff"/>
+    </linearGradient>
+    <pattern id="dust" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#9eadff" opacity=".18"/>
+    </pattern>
+    <path id="star" d="M0-11 Q1-1 11 0 Q1 1 0 11 Q-1 1-11 0 Q-1-1 0-11Z"/>
+    <path id="loop" pathLength="600" d="M-113.02 65.25 C-116.81 58.67 -118.87 51.1 -119 43.07 C-119.13 35.04 -117.34 26.56 -113.64 18.22 C-109.94 9.87 -104.35 1.67 -97.09 -5.83 C-89.84 -13.33 -80.93 -20.13 -70.8 -25.77 C-60.67 -31.41 -49.31 -35.89 -37.31 -38.91 C-25.3 -41.94 -12.65 -43.5 0 -43.5 C12.65 -43.5 25.3 -41.94 37.31 -38.91 C49.31 -35.89 60.67 -31.41 70.8 -25.77 C80.93 -20.13 89.84 -13.33 97.09 -5.83 C104.35 1.67 109.94 9.87 113.64 18.22 C117.34 26.56 119.13 35.04 119 43.07 C118.87 51.1 116.81 58.67 113.02 65.25 C109.22 71.83 103.69 77.39 96.8 81.52 C89.91 85.65 81.67 88.34 72.59 89.31 C63.52 90.28 53.62 89.53 43.5 87 C33.38 84.47 23.04 80.15 13.08 74.2 C3.13 68.25 -6.43 60.65 -15.05 51.77 C-23.67 42.88 -31.35 32.71 -37.67 21.75 C-44 10.79 -48.97 -0.95 -52.36 -12.85 C-55.74 -24.76 -57.54 -36.83 -57.72 -48.43 C-57.9 -60.03 -56.46 -71.14 -53.59 -81.17 C-50.72 -91.2 -46.42 -100.15 -41.04 -107.52 C-35.67 -114.89 -29.22 -120.69 -22.2 -124.59 C-15.18 -128.49 -7.59 -130.5 0 -130.5 C7.59 -130.5 15.18 -128.49 22.2 -124.59 C29.22 -120.69 35.67 -114.89 41.04 -107.52 C46.42 -100.15 50.72 -91.2 53.59 -81.17 C56.46 -71.14 57.9 -60.03 57.72 -48.43 C57.54 -36.83 55.74 -24.76 52.36 -12.85 C48.97 -0.95 44 10.79 37.67 21.75 C31.35 32.71 23.67 42.88 15.05 51.77 C6.43 60.65 -3.13 68.25 -13.08 74.2 C-23.04 80.15 -33.38 84.47 -43.5 87 C-53.62 89.53 -63.52 90.28 -72.59 89.31 C-81.67 88.34 -89.91 85.65 -96.8 81.52 C-103.69 77.39 -109.22 71.83 -113.02 65.25Z"/>
+    <path id="over" pathLength="300" d="M-113.02 65.25 C-116.81 58.67 -118.87 51.1 -119 43.07 C-119.13 35.04 -117.34 26.56 -113.64 18.22 C-109.94 9.87 -104.35 1.67 -97.09 -5.83 C-89.84 -13.33 -80.93 -20.13 -70.8 -25.77 C-60.67 -31.41 -49.31 -35.89 -37.31 -38.91 C-25.3 -41.94 -12.65 -43.5 0 -43.5 M113.02 65.25 C109.22 71.83 103.69 77.39 96.8 81.52 C89.91 85.65 81.67 88.34 72.59 89.31 C63.52 90.28 53.62 89.53 43.5 87 C33.38 84.47 23.04 80.15 13.08 74.2 C3.13 68.25 -6.43 60.65 -15.05 51.77 C-23.67 42.88 -31.35 32.71 -37.67 21.75 M0 -130.5 C7.59 -130.5 15.18 -128.49 22.2 -124.59 C29.22 -120.69 35.67 -114.89 41.04 -107.52 C46.42 -100.15 50.72 -91.2 53.59 -81.17 C56.46 -71.14 57.9 -60.03 57.72 -48.43 C57.54 -36.83 55.74 -24.76 52.36 -12.85 C48.97 -0.95 44 10.79 37.67 21.75"/>
+    <style>
+      @keyframes spin { to { transform: rotate(360deg) } }
+      @keyframes travel { to { stroke-dashoffset: -100 } }
+      @keyframes breathe { 50% { opacity: .35 } }
+      @keyframes arrive { from { opacity: .15; transform: translateX(-14px) } }
+      @media (prefers-reduced-motion: no-preference) {
+        .sculpture { transform-origin: 0 0; animation: spin 72s linear infinite }
+        .glint { animation: travel 6s linear infinite }
+        .drift { animation: travel 20s linear infinite reverse }
+        .spark { animation: breathe 3.6s ease-in-out infinite }
+        .intro { animation: arrive .85s ease-out both }
+      }
+    </style>
+  </defs>
+  <rect width="1000" height="350" rx="24" fill="url(#night)"/>
+  <rect width="1000" height="350" rx="24" fill="url(#dust)"/>
+  <ellipse clip-path="url(#frame)" cx="737" cy="175" rx="366" ry="296" fill="url(#halo)"/>
+  <g transform="translate(750 175) rotate(16)">
+    <circle r="163" fill="none" stroke="#a4b6ff" stroke-width="1" stroke-dasharray="1 7" opacity=".36"/>
+    <g class="sculpture" fill="none">
+      <use xlink:href="#loop" stroke="#080e2a" stroke-width="56"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="53"/>
+      <use xlink:href="#loop" stroke="#101944" stroke-width="51"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="47" opacity="0.55"/>
+      <use xlink:href="#loop" stroke="#111e4d" stroke-width="45"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="40" opacity="0.76"/>
+      <use xlink:href="#loop" stroke="#14205c" stroke-width="38"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="33" opacity="0.92"/>
+      <use xlink:href="#loop" stroke="#192671" stroke-width="31"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="26"/>
+      <use xlink:href="#loop" stroke="#1a3386" stroke-width="23"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="18"/>
+      <use xlink:href="#loop" stroke="#21419a" stroke-width="15"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="10"/>
+      <use xlink:href="#loop" stroke="#385bc3" stroke-width="7"/>
+      <use xlink:href="#loop" stroke="url(#spectrum)" stroke-width="4"/>
+      <use xlink:href="#loop" stroke="#e2ffff" stroke-width="1" opacity="0.7"/>
+      <use xlink:href="#loop" class="glint" stroke="#efffff" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.4 2.6 1 3 4 89" />
+      <use xlink:href="#loop" class="drift" stroke="#cffbff" opacity=".38" stroke-width="40" stroke-dasharray=".38 19.62" />
+      <use xlink:href="#over" stroke="#080e2a" stroke-width="56"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="53"/>
+      <use xlink:href="#over" stroke="#101944" stroke-width="51"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="47" opacity="0.55"/>
+      <use xlink:href="#over" stroke="#111e4d" stroke-width="45"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="40" opacity="0.76"/>
+      <use xlink:href="#over" stroke="#14205c" stroke-width="38"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="33" opacity="0.92"/>
+      <use xlink:href="#over" stroke="#192671" stroke-width="31"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="26"/>
+      <use xlink:href="#over" stroke="#1a3386" stroke-width="23"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="18"/>
+      <use xlink:href="#over" stroke="#21419a" stroke-width="15"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="10"/>
+      <use xlink:href="#over" stroke="#385bc3" stroke-width="7"/>
+      <use xlink:href="#over" stroke="url(#spectrum)" stroke-width="4"/>
+      <use xlink:href="#over" stroke="#e2ffff" stroke-width="1" opacity="0.7"/>
+      <use xlink:href="#over" class="glint" stroke="#efffff" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.4 2.6 1 3 4 89" />
+      <use xlink:href="#over" class="drift" stroke="#cffbff" opacity=".38" stroke-width="40" stroke-dasharray=".38 19.62" />
+    </g>
+  </g>
+  <g fill="#bbfaff" class="spark">
+    <use xlink:href="#star" transform="translate(550 85)"/>
+    <use xlink:href="#star" transform="translate(902 270) scale(.72)"/>
+    <use xlink:href="#star" transform="translate(922 64) scale(.55)"/>
+    <use xlink:href="#star" transform="translate(523 240) scale(.48)"/>
+  </g>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <g class="intro" font-weight="bold" font-size="100" letter-spacing="-4.5">
+      <text x="58" y="129" fill="#f8fbff">Abhishek</text>
+      <text x="58" y="222" fill="url(#ink)">Anand<tspan class="spark" fill="#bb9fff">.</tspan></text>
+    </g>
+    <path d="M66 267l9 9-9 9m15 0h11" fill="none" stroke="#64f0eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="110" y="285" font-size="26" fill="#d9e4ff" letter-spacing=".45">Software developer <tspan fill="#84dafa">&amp;</tspan> writer</text>
+  </g>
+</svg>
